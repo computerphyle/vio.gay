@@ -272,3 +272,22 @@ details[open] summary {
   line-height: 29px;
   opacity: 0.6;
 }
+
+table {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+@media only screen and (max-width: 599px) {
+  #container {
+    margin: 1.5em auto;
+    outline-width: 4px;
+  }
+  #header li a {
+    padding-right: 0.5em;
+  }
+  pre {
+    font-size: 0.85em;
+  }
+}
